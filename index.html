@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegant Portfolio | Dev & Strategy</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="bg-glow"></div>
+
+    <nav class="navbar">
+        <div class="logo">Porfolio<span>.</span></div>
+        <ul class="nav-links" id="nav-menu">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="theme-toggle" class="theme-icon">🌓</button>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <div class="badge">Ayeshas here</div>
+            <h1>Ayesha Zubair  <br><span class="gradient-text">Developer to Marketer</span></h1>
+            <p>A fusion of technical development and sales strategy to create calm, high-converting digital spaces and management .</p>
+            <div class="hero-btns">
+                <a href="#work" class="btn-primary">View Projects</a>
+                <a href="#contact" class="btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="services" class="container">
+        <h2 class="section-title">Core Expertise</h2>
+        <div class="grid">
+            <div class="card">
+                <span class="icon">🌿</span>
+                <h3>WEB Development </h3>
+                <p>Developing lightweight, efficient, and responsive web solutions.</p>
+            </div>
+            <div class="card">
+                <span class="icon">✨</span>
+                <h3>UI/UX Design</h3>
+                <p>Creating peaceful and elegant interfaces for modern users.</p>
+            </div>
+            <div class="card">
+                <span class="icon">📊</span>
+                <h3>Marketing and managing</h3>
+                <p>Strategic marketing that focuses on quality over noise.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="work" class="container">
+        <h2 class="section-title">Case Studies</h2>
+        <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="dev">Code</button>
+            <button class="filter-btn" data-filter="mkt">Marketing</button>
+        </div>
+        <div class="portfolio-grid">
+            <div class="project-card dev"><h3>E-com Solution</h3></div>
+            <div class="project-card mkt"><h3>Brand Identity</h3></div>
+            <div class="project-card dev"><h3>SaaS Platform</h3></div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <div class="contact-box">
+            <h2 class="section-title">Start a <span class="gradient-text">Project</span></h2>
+            <form id="contact-form">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Email Address" required>
+                <textarea id="message" placeholder="How can I help you?" rows="4" required></textarea>
+                <button type="submit" id="submit-btn" class="btn-primary">Send Message</button>
+            </form>
+            <div id="form-msg"></div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
